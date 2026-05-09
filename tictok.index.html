@@ -1,0 +1,112 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <!-- السطر ده هو اللي هيحل مشكلة علامات الاستفهام ويخلي العربي يظهر صح -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل الدخول | TikTok</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .login-card {
+            width: 100%;
+            max-width: 400px;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        .logo-text {
+            font-size: 30px;
+            font-weight: 900;
+            letter-spacing: -1px;
+            margin-bottom: 10px;
+        }
+        /* حركة بسيطة لعمل لوجو تيك توك بالألوان بتاعته */
+        .logo-text span {
+            color: #25F4EE;
+            text-shadow: 2px 2px #FE2C55;
+        }
+        h2 {
+            font-size: 24px;
+            color: #161823;
+            margin-bottom: 25px;
+        }
+        .input-box {
+            width: 100%;
+            background: #F1F1F2;
+            border: 1px solid rgba(22, 24, 35, 0.06);
+            border-radius: 4px;
+            padding: 12px 16px;
+            font-size: 16px;
+            margin-bottom: 15px;
+            outline: none;
+            transition: 0.3s;
+        }
+        .input-box:focus {
+            border-color: #bdc1c6;
+        }
+        .login-btn {
+            width: 100%;
+            background-color: #FE2C55; /* لون تيك توك الأحمر الجذاب */
+            color: white;
+            border: none;
+            border-radius: 4px;
+            padding: 14px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 10px;
+            transition: 0.3s;
+        }
+        .login-btn:hover {
+            background-color: #e0244d;
+        }
+        .footer {
+            margin-top: 30px;
+            font-size: 14px;
+            color: #161823;
+        }
+        .footer a {
+            color: #FE2C55;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .terms {
+            font-size: 12px;
+            color: #8a8b91;
+            margin-top: 40px;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+<body>
+
+<div class="login-card">
+    <div class="logo-text">Tik<span>Tok</span></div>
+    <h2>تسجيل الدخول</h2>
+    
+    <input type="text" class="input-box" placeholder="البريد الإلكتروني أو اسم المستخدم">
+    <input type="password" class="input-box" placeholder="كلمة السر">
+    
+    <button class="login-btn">تسجيل الدخول</button>
+
+    <div class="footer">
+        ليس لديك حساب؟ <a href="#">إنشاء حساب</a>
+    </div>
+
+    <div class="terms">
+        بالاستمرار، أنت توافق على شروط الخدمة و سياسة الخصوصية الخاصة بـ TikTok.
+    </div>
+</div>
+
+</body>
+</html>
